@@ -26,6 +26,8 @@
 * <details>
   <summary>Miscellaneous</summary>
 
+  * [Title Screen](Title-Screen)
+  * [File Select](File-Select)
   * [Castle Grounds](Castle-Grounds)
 
   </details>

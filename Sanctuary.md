@@ -1,0 +1,23 @@
+| Item | Details |
+| - | - |
+| Author(s) | [Wimzy](Wimzy) |
+| Alternate Name(s) | Peach's Sanctuary |
+| Leading To | [Castle Grounds](Castle-Grounds), [Upstairs](Upstairs), [Sanctuary (Hallway)](Sanctuary-(Hallway)) |
+| Leading From | [Castle Grounds](Castle-Grounds), [Upstairs](Upstairs), [Sanctuary (Hallway)](Sanctuary-(Hallway)) |
+| Prerequisites | First key acquired |
+| Music | Depths https://youtu.be/N-mSE9j23bE?si=47t8JwXmuM5zRsq9 |
+
+#### Technical Info
+| Item | Details |
+| - | - |
+| Area ID | 1 |
+| Course | Snowman's Land |
+
+## About
+The resting place of a once great ruler. This area hold heavy lore significance pertaining to the hack.
+
+## Trivia
+* The area was directly inspired from a video by Laith Hijazi https://youtu.be/zyBjiruXK7Y?si=xo9dZBrwLRewPXUU.
+
+## Gallery
+TBD

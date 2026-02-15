@@ -2,8 +2,8 @@
 | - | - |
 | Author(s) | [Wimzy](Wimzy) |
 | Alternate Name(s) | Castle Exterior |
-| Leading To | [Castle Inside](Castle-Inside), [Sanctuary](Sanctuary), [Inner Castle](Inner-Castle), [Familiar Lobby](Familiar-Lobby) |
-| Leading From | [Castle Inside](Castle-Inside), [Sanctuary](Sanctuary), [Inner Castle](Inner-Castle), [Familiar Lobby](Familiar-Lobby), [File Select](File-Select) |
+| Leading To | [Castle Inside](Castle-Inside), [Familiar Lobby](Familiar-Lobby), [Inner Castle](Inner-Castle), [Sanctuary](Sanctuary) |
+| Leading From | [Castle Inside](Castle-Inside), [Familiar Lobby](Familiar-Lobby), [File Select](File-Select), [Inner Castle](Inner-Castle), [Sanctuary](Sanctuary) |
 | Prerequisites | Have a TUL rom in your possession |
 
 #### Technical Info

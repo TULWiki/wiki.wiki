@@ -26,7 +26,7 @@ The start of the game. The area is an expansion of the castle grounds as seen in
 <br>The front of the castle, leading to [Castle Inside](Castle-Inside).<br>
 <img width="640" height="360" alt="image" src="https://github.com/user-attachments/assets/f60ed469-6ed2-46da-9d74-84a0a56ed741" />
 
-<br>Another angle that shows the exterior facing away from the castle. The leftmost tunnel leads to [Sanctuary](Sanctuary).<br>
+<br>Another angle that shows the exterior facing away from the castle. The leftmost tunnel leads to an interior.<br>
 <img width="640" height="360" alt="image" src="https://github.com/user-attachments/assets/5d3a94f9-1527-4eec-880f-0ae39d7bf3aa" />
 
 <br>The interior of the tunnel. The double doors lead to [Sanctuary](Sanctuary).<br>

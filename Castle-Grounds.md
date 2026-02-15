@@ -29,6 +29,9 @@ The start of the game. The area is an expansion of the castle grounds as seen in
 <br>Another angle that shows the exterior facing away from the castle. The leftmost tunnel leads to [Sanctuary](Sanctuary).<br>
 <img width="640" height="360" alt="image" src="https://github.com/user-attachments/assets/5d3a94f9-1527-4eec-880f-0ae39d7bf3aa" />
 
+<br>The interior of the tunnel. The double doors lead to [Sanctuary](Sanctuary).<br>
+<img width="640" height="360" alt="image" src="https://github.com/user-attachments/assets/cb930614-fd31-41d1-940b-026b691780c2" />
+
 <br>The area behind the castle, leading to [Familiar Lobby](Familiar-Lobby).<br>
 <img width="640" height="360" alt="image" src="https://github.com/user-attachments/assets/c077caf7-930f-42d3-9523-4d22a9489d71" />
 
@@ -36,5 +39,4 @@ The start of the game. The area is an expansion of the castle grounds as seen in
 <img width="640" height="360" alt="image" src="https://github.com/user-attachments/assets/222bdb7d-04b2-4581-a664-f9ad64dd7a4d" />
 
 <br>A grate under the bridge, requiring the vanish cap to access.<br>
-<img width="768" height="473" alt="image" src="https://github.com/user-attachments/assets/4413f7d1-45f1-449d-8ef9-85c658e4862d" />
-
+<img width="640" height="360" alt="Screenshot 2026-02-15 195828" src="https://github.com/user-attachments/assets/c5fcf413-30b3-4209-93cb-e5a3048f16f0" />

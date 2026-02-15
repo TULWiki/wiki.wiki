@@ -4,6 +4,6 @@
 
   <summary>Areas</summary>
 
-*   [Castle Exterior](https://github.com/TULWiki/tulwiki.github.io/wiki/Castle-Exterior)
+*   [Castle Exterior](Castle-Exterior)
 
 </details>

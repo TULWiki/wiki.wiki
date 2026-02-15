@@ -5,7 +5,32 @@
 <details>
 <summary>Areas</summary>
 
-* [Castle Exterior](Castle-Exterior)
+* <details>
+  <summary>Lobbies</summary>
+  
+  * [Castle Inside](Castle-Inside)
+  * [Familiar Lobby](Familiar-Lobby)
+  * [Sanctuary](Sanctuary)
+  * [Inner Castle](Inner-Castle)
+
+  </details>
+
+
+* <details>
+  <summary>Stages</summary>
+  
+  * TBD
+
+  </details>
+
+* <details>
+  <summary>Miscellaneous</summary>
+
+  * [Castle Exterior](Castle-Exterior)
+
+  </details>
+
+</details>
 
 </details>
 

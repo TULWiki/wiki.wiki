@@ -26,7 +26,7 @@
 * <details>
   <summary>Miscellaneous</summary>
 
-  * [Castle Exterior](Castle-Exterior)
+  * [Castle Grounds](Castle-Grounds)
 
   </details>
 

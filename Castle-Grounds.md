@@ -16,7 +16,7 @@
 The start of the game. The area is an expansion of the castle grounds as seen in patent screenshots, including many new sections and warp connections. 
 
 ## Trivia
-This area has gone through the most revisions out of any in the hack.
+* This area has gone through the most revisions out of any in the hack.
 
 ## Gallery
 TBD

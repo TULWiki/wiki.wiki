@@ -19,7 +19,12 @@
 * <details>
   <summary>Stages</summary>
   
-  * TBD
+  * [Bob-omb Grasslands](Bob-omb-Grasslands)
+  * [Beach](Beach)
+  * Snow Ridge (temp)
+  * Lava Cavern (temp)
+  * Rocky Bay (temp)
+  * Ice Capsule (temp)
 
   </details>
 
@@ -29,6 +34,7 @@
   * [Title Screen](Title-Screen)
   * [File Select](File-Select)
   * [Castle Grounds](Castle-Grounds)
+  * [Sanctuary (Hallway)](Sanctuary-(Hallway))
 
   </details>
 

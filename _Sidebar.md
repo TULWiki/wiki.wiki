@@ -8,3 +8,10 @@
 * [Castle Exterior](Castle-Exterior)
 
 </details>
+
+<details>
+<summary>People</summary>
+
+* [Wimzy](Wimzy)
+
+</details>

@@ -12,6 +12,7 @@
   * [Familiar Lobby](Familiar-Lobby)
   * [Sanctuary](Sanctuary)
   * [Inner Castle](Inner-Castle)
+  * [Resolute Lobby](Resolute-Lobby)
 
   </details>
 
@@ -23,8 +24,12 @@
   * [Beach](Beach)
   * Snow Ridge (temp)
   * Lava Cavern (temp)
+  * [Floating Magma Fort](Floating-Magma-Fort)
   * Rocky Bay (temp)
-  * Ice Capsule (temp)
+  * [Shivering Overpass Mountain](Shivering-Overpass-Mountain)
+  * Flying Fortress (temp)
+  * Desert (temp)
+  * [Inner Castle?](eltsaC-rennI)
 
   </details>
 
@@ -35,6 +40,12 @@
   * [File Select](File-Select)
   * [Castle Grounds](Castle-Grounds)
   * [Sanctuary (Hallway)](Sanctuary-(Hallway))
+  * Road to Consciousness (temp)
+  * Whiteout (temp)
+  * Whiteout (Red) (temp)
+  * [Castle Wall](Castle-Wall)
+  * [Monochrome City](Monochrome-City)
+  * [Basement](Basement)
 
   </details>
 
@@ -46,5 +57,6 @@
 <summary>People</summary>
 
 * [Wimzy](Wimzy)
+* [Laith Hijazi](Laith-Hijazi)
 
 </details>

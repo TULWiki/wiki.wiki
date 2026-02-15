@@ -38,10 +38,10 @@ The first lobby in the game. The area is an alteration of the castle inside from
 <br>The first painting room for [Bob-omb Grasslands](Bob-omb-Grasslands), featuring the gardening toad.<br>
 <img width="640" height="auto" alt="image" src="https://github.com/user-attachments/assets/817fd860-4207-475e-82ac-730e0d9604e8" />
 
-<br>The second painting room for [Lava Cavern](Lava-Cavern).<br>
+<br>The second painting room for [Snow Ridge](Snow-Ridge).<br>
 <img width="640" height="auto" alt="image" src="https://github.com/user-attachments/assets/d11b99c6-b196-40d7-a671-90e0a23f80d3" />
 
-<br>The third painting room for [Snow Ridge](Snow-Ridge).<br>
+<br>The third painting room for [Lava Cavern](Lava-Cavern).<br>
 <img width="640" height="auto" alt="image" src="https://github.com/user-attachments/assets/34e21582-a1ae-4b80-960e-aeb651d3fd78" />
 
 <br>Hot!<br>
@@ -53,7 +53,10 @@ The first lobby in the game. The area is an alteration of the castle inside from
 <br>The Bowser corridor leading to N/A.<br>
 <img width="640" height="auto" alt="image" src="https://github.com/user-attachments/assets/99efc5a9-8922-450b-ac85-a125c286d43b" />
 
-<br>The side room leading to [Rec Room].(Rec-Room)<br>
+<br>The painting on the roof leading to [Sky-High Haven](Sky-High-Haven).
+<img width="640" height="auto" alt="image" src="https://github.com/user-attachments/assets/fe5c082d-9186-49d7-8358-04e4184c86e0" />
+
+<br>The side room leading to [Rec Room](Rec-Room).<br>
 <img width="640" height="auto" alt="image" src="https://github.com/user-attachments/assets/8a35ee1b-8f20-4d35-8ef5-e75fc7014d23" />
 
 <br>The Back hallway leading to [Courtyard](Courtyard).<br>

@@ -4,7 +4,7 @@
 | Alternate Name(s) | Castle Exterior |
 | Leading To | [Castle Inside](Castle-Inside), [Familiar Lobby](Familiar-Lobby), [Inner Castle](Inner-Castle), [Sanctuary](Sanctuary) |
 | Leading From | [Castle Inside](Castle-Inside), [Familiar Lobby](Familiar-Lobby), [File Select](File-Select), [Inner Castle](Inner-Castle), [Sanctuary](Sanctuary) |
-| Prerequisites | Nothing |
+| Prerequisites | None |
 | Music | None
 
 #### Technical Info

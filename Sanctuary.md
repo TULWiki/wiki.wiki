@@ -17,7 +17,7 @@
 The resting place of a once great ruler. This area holds heavy lore significance pertaining to the hack.
 
 ## Trivia
-* The area was directly inspired from a video by Laith Hijazi https://youtu.be/zyBjiruXK7Y?si=xo9dZBrwLRewPXUU.
+* The area was directly inspired from a [video](https://youtu.be/zyBjiruXK7Y?si=xo9dZBrwLRewPXUU) by [Laith Hijazi](Laith-Hijazi).
 
 ## Gallery
 TBD

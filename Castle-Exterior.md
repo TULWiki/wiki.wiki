@@ -1,15 +1,13 @@
-# Castle Exterior
-
-|  |  |
+| Item | Details |
 | - | - |
-| Author(s) | Wimzy |
+| Author(s) | [Wimzy](Wimzy) |
 | Alternate Name(s) | None |
 | Leading To | TBD |
 | Leading From | TBD |
 | Prerequisites | Nothing |
 
 #### Technical Info
-| | |
+| Item | Details |
 | - | - |
 | Area ID | |
 | Course Number | |

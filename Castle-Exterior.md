@@ -10,7 +10,7 @@
 | Item | Details |
 | - | - |
 | Area ID | |
-| Course Number | |
+| Course | |
 | Internal Name | |
 
 ## About

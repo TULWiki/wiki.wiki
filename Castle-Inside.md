@@ -16,7 +16,7 @@
 
 ## About
 
-The first lobby in the game. The area is an alteration of the castle inside from vanilla sm64, including new leves and warp connections. 
+The first lobby in the game. The area is an alteration of the castle inside from vanilla sm64, including new levels and warp connections. 
 
 ## Trivia
 

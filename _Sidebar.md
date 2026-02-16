@@ -22,13 +22,13 @@
   
   * [Bob-omb Grasslands](Bob-omb-Grasslands)
   * [Beach](Beach)
-  * Snow Ridge (temp)
-  * Lava Cavern (temp)
+  * [Snow Ridge](Snow-Ridge)
+  * [Lava Cavern](Lava-Cavern)
   * [Floating Magma Fort](Floating-Magma-Fort)
-  * Rocky Bay (temp)
+  * [Rocky Bay](Rocky-Bay)
   * [Shivering Overpass Mountain](Shivering-Overpass-Mountain)
-  * Flying Fortress (temp)
-  * Desert (temp)
+  * [Foliage Fortress](Foliage-Fortress)
+  * [Desert](Desert)
   * [Inner Castle?](eltsaC-rennI)
 
   </details>
@@ -40,17 +40,20 @@
   * [File Select](File-Select)
   * [Castle Grounds](Castle-Grounds)
   * [Sanctuary (Hallway)](Sanctuary-(Hallway))
-  * Road to Consciousness (temp)
+  * [Road to Consciousness](Road-to-Consciousness)
   * [Desolate](Desolate)
   * [Anguish](Anguish)
   * [Castle Wall](Castle-Wall)
   * [Monochrome City](Monochrome-City)
   * [Basement](Basement)
   * [Land of the Lost](Land-of-the-Lost)
-  * Overgrown Enclosure (temp)
-  * Lake of the Fallen (temp)
+  * [Overgrown Enclosure](Overgrown-Enclosure)
+  * [Lake of the Fallen](Lake-of-the-Fallen)
   * [Courtyard](Courtyard)
   * [Moonlit Courtyard](Moonlit-Courtyard)
+  * [Cerebral Labyrinth](Cerebral-Labyrinth)
+  * [Graveyard](Graveyard)
+  * [Life to Death](Life-to-Death)
 
   </details>
 

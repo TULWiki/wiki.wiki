@@ -20,7 +20,7 @@ The resting place of a once great ruler. This area holds heavy lore significance
 ## Trivia
 
 * The area was directly inspired from a [video](https://youtu.be/zyBjiruXK7Y?si=xo9dZBrwLRewPXUU) by [Laith Hijazi](Laith-Hijazi).
-* The area was featured in a [tape](https://youtu.be/orj2rOcR4-E?si=1WwmEJ18jIC9ZCqO&t=519) by [Wimzy](Wimzy)
+* The area was featured in a [tape](https://youtu.be/orj2rOcR4-E?si=1WwmEJ18jIC9ZCqO&t=519) by [Wimzy](Wimzy).
 
 ## Gallery
 

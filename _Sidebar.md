@@ -41,11 +41,16 @@
   * [Castle Grounds](Castle-Grounds)
   * [Sanctuary (Hallway)](Sanctuary-(Hallway))
   * Road to Consciousness (temp)
-  * Whiteout (temp)
-  * Whiteout (Red) (temp)
+  * [Desolate](Desolate)
+  * [Anguish](Anguish)
   * [Castle Wall](Castle-Wall)
   * [Monochrome City](Monochrome-City)
   * [Basement](Basement)
+  * [Land of the Lost](Land-of-the-Lost)
+  * Overgrown Enclosure (temp)
+  * Lake of the Fallen (temp)
+  * [Courtyard](Courtyard)
+  * [Moonlit Courtyard](Moonlit-Courtyard)
 
   </details>
 

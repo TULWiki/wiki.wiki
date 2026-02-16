@@ -44,3 +44,14 @@ The resting place of a once great ruler. This area holds heavy lore significance
 
 <br>The top of the spiral staircase.<br>
 <img width="640" height="auto" alt="image" src="https://github.com/user-attachments/assets/0fa74e65-3ef5-47fa-8159-d4268ee31846" />
+
+<br>The room with the fading clock.<br>
+<img width="640" height="auto" alt="image" src="https://github.com/user-attachments/assets/e11b7aa0-fee8-4ce0-b736-83389570b75f" />
+
+<br>The room of light and dark.<br>
+<img width="640" height="auto" alt="image" src="https://github.com/user-attachments/assets/e31ce7d0-d4ff-4bd9-b7d0-3c71f13a1c88" />
+
+<br>The void.<br>
+<img width="640" height="auto" alt="image" src="https://github.com/user-attachments/assets/01f9ab85-54b4-45e8-bb1f-3b49c7c2efa4" />
+
+

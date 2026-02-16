@@ -16,12 +16,12 @@
 
 ## About
 
-The first lobby in the game. The area is an alteration of the castle inside from vanilla sm64, including new levels and warp connections. 
+The first lobby in the game. The area is an alteration of the castle inside from vanilla SM64, including new levels and warp connections. 
 
 ## Trivia
 
 * The "uncanny" feeling the area produces is mainly a result of texture changes, as the additions to geometry are quite subtle. Notably, the Key and Star doors are swapped.
-* In earlier drafts of the area, it was planned to act akin to b3313, where several similar versions of the same area would be chosen upon warping to it. This was scrapped, however.
+* In earlier drafts of the area, it was planned to act akin to B3313, where several similar versions of the same area would be chosen upon warping to it. This was scrapped, however.
 * This was one of the first area edits made in the hacks history.
 
 

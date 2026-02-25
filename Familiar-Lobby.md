@@ -15,10 +15,11 @@
 
 ## About
 
-A. The area is an expansion of the castle grounds as seen in patent screenshots, including many new sections and warp connections. 
+A unique take on the beta lobby as seen in early footage. The area contains four levels that thematically parallel the levels from the original beta lobby, as well as two cap stages (vanish and metal).
 
 ## Trivia
 
-* This area has gone through the most revisions out of any in the hack.
+* The sign above the sun statue references a sign in a [tape](https://youtu.be/TZpGgfeVmuA?si=PUEEqwmupX050NPm&t=369) by Emmy.
+* The sun, moon and star found in this lobby are spatially aligned with their counterparts in the [Castle Grounds](Castle-Grounds).
 
 ## Gallery
